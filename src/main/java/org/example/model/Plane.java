@@ -1,11 +1,10 @@
 package org.example.model;
 
-import lombok.AllArgsConstructor;
-
 import java.util.List;
+import lombok.AllArgsConstructor;
 
 @AllArgsConstructor
 public class Plane {
-    private List<Point> points;
-    private Double slope;
+  private List<Point> points;
+  private Double slope;
 }

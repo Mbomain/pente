@@ -1,5 +1,6 @@
 package org.example.service;
 
+import java.io.File;
 import java.io.FileReader;
 import java.util.HashSet;
 import java.util.Set;
@@ -9,10 +10,10 @@ import org.json.JSONArray;
 import org.json.JSONObject;
 import org.json.JSONTokener;
 
-public class ReadGeoJson implements Function<String, Set<Point>> {
+public class GeoJsonReader implements Function<File, Set<Point>> {
 
   @Override
-  public Set<Point> apply(String filePath) {
+  public Set<Point> apply(File filePath) {
     Set<Point> points = new HashSet<>();
 
     try (FileReader reader = new FileReader(filePath)) {
