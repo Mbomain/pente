@@ -1,4 +1,4 @@
-package org.example.model;
+package grp2.geojobs.roof.model;
 
 public record Plane(Vector normal, double adjustmentCst) {
 

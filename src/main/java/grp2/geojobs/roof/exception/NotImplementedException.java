@@ -1,4 +1,4 @@
-package org.example.exception;
+package grp2.geojobs.roof.exception;
 
 public class NotImplementedException extends RuntimeException {
   public NotImplementedException(String message) {

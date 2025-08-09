@@ -1,4 +1,4 @@
-package org.example.service;
+package grp2.geojobs.roof.service;
 
 import static org.junit.jupiter.api.Assertions.*;
 

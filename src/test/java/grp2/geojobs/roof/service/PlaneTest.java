@@ -1,10 +1,10 @@
-package org.example.service;
+package grp2.geojobs.roof.service;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-import org.example.model.Plane;
-import org.example.model.Point;
-import org.example.model.Vector;
+import grp2.geojobs.roof.model.Plane;
+import grp2.geojobs.roof.model.Point;
+import grp2.geojobs.roof.model.Vector;
 import org.junit.jupiter.api.Test;
 
 class PlaneTest {

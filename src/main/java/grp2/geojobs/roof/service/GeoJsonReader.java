@@ -1,10 +1,10 @@
-package org.example.service;
+package grp2.geojobs.roof.service;
 
+import grp2.geojobs.roof.model.Point;
 import java.io.*;
 import java.util.HashSet;
 import java.util.Set;
 import java.util.function.Function;
-import org.example.model.Point;
 import org.json.JSONObject;
 import org.json.JSONTokener;
 

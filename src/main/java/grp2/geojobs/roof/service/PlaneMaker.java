@@ -1,10 +1,10 @@
-package org.example.service;
+package grp2.geojobs.roof.service;
 
+import grp2.geojobs.roof.exception.NotImplementedException;
+import grp2.geojobs.roof.model.Plane;
+import grp2.geojobs.roof.model.Point;
 import java.util.List;
 import java.util.Set;
-import org.example.exception.NotImplementedException;
-import org.example.model.Plane;
-import org.example.model.Point;
 
 public class PlaneMaker {
 
