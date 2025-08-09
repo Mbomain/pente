@@ -1,23 +1,64 @@
 plugins {
     id 'java'
+    id 'jacoco'
 }
 
-group = 'org.example'
 version = '1.0-SNAPSHOT'
 
 repositories {
     mavenCentral()
 }
 
+java {
+    group = 'grp2.geojobs.roof'
+    sourceCompatibility = '21'
+    targetCompatibility = '21'
+}
+
+jacoco {
+    toolVersion = "0.8.13"
+}
+
+jacocoTestCoverageVerification {
+    dependsOn test
+
+    afterEvaluate {
+        classDirectories.setFrom(
+                files(classDirectories.files.collect {
+                    fileTree(dir: it)
+                })
+        )
+    }
+
+    violationRules {
+        rule {
+            element = 'BUNDLE'
+            limit {
+                counter = 'LINE'
+                value = 'COVEREDRATIO'
+                minimum = 0.6
+            }
+        }
+    }
+
+    finalizedBy jacocoTestReport
+}
+
+
 dependencies {
     testImplementation 'org.junit.jupiter:junit-jupiter-api:5.10.0'
     testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.10.0'
 
-    implementation 'org.projectlombok:lombok:1.18.38'
+    compileOnly 'org.projectlombok:lombok:1.18.38'
+    annotationProcessor 'org.projectlombok:lombok:1.18.38'
+
+    testCompileOnly 'org.projectlombok:lombok:1.18.38'
+    testAnnotationProcessor 'org.projectlombok:lombok:1.18.38'
 
     implementation 'org.json:json:20231013'
 }
 
 test {
     useJUnitPlatform()
+    finalizedBy jacocoTestCoverageVerification
 }
