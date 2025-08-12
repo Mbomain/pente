@@ -3,7 +3,7 @@ package grp2.geojobs.roof.model;
 import grp2.geojobs.roof.exception.NotImplementedException;
 import java.util.Set;
 
-public record TolerantPlane(Plane plane, double depth) {
+public record TolerantPlane(Plane plane, double thickness) {
 
   public static TolerantPlane make(Set<Point> pointCould) {
     throw new NotImplementedException("Not implemented yet");
