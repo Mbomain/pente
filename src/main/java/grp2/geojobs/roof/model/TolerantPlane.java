@@ -4,7 +4,12 @@ import grp2.geojobs.roof.exception.NotImplementedException;
 import java.util.Set;
 
 public record TolerantPlane(Plane plane, double depth) {
+
   public static TolerantPlane make(Set<Point> pointCould) {
+    throw new NotImplementedException("Not implemented yet");
+  }
+
+  public static Set<Point> getNeighbours(Set<Point> pointCould) {
     throw new NotImplementedException("Not implemented yet");
   }
 
